@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src/main",
+    "outDir": "dist/main",
+    "lib": ["ES2022"],
+    "types": ["node", "electron"]
+  },
+  "include": ["src/main/**/*.ts"],
+  "references": [
+    { "path": "../../packages/domain-core" },
+    { "path": "../../packages/world-discovery" },
+    { "path": "../../packages/sync-contracts" },
+    { "path": "../../packages/provider-google-drive" }
+  ]
+}

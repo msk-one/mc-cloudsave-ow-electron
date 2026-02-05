@@ -1,0 +1,29 @@
+{
+  "name": "mc-cloudsave-ow-electron",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20 <26"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @mc-cloudsave/overwolf-app dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "test:unit": "pnpm -r test:unit",
+    "test:e2e": "pnpm --filter @mc-cloudsave/overwolf-app test:e2e",
+    "validate:release": "node scripts/release-checklist.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "@typescript-eslint/eslint-plugin": "^8.24.1",
+    "@typescript-eslint/parser": "^8.24.1",
+    "eslint": "^9.20.1",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-plugin-import": "^2.31.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "composite": true,
+    "baseUrl": ".",
+    "paths": {
+      "@mc-cloudsave/domain-core": ["packages/domain-core/src/index.ts"],
+      "@mc-cloudsave/world-discovery": ["packages/world-discovery/src/index.ts"],
+      "@mc-cloudsave/sync-contracts": ["packages/sync-contracts/src/index.ts"],
+      "@mc-cloudsave/provider-google-drive": ["packages/provider-google-drive/src/index.ts"],
+      "@mc-cloudsave/test-utils": ["packages/test-utils/src/index.ts"]
+    }
+  }
+}
